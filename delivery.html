@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="EN-CA">
+<head>
+  <meta charset="UTF-8">
+  <title>Hermes Express</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    
+    body {
+      background-color: #fff1e6;
+      margin: 0;
+    }
+    
+    .container {
+      width: 1200px;
+      margin: 0 auto;
+    }
+    
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 80px;
+      padding: 20px;
+    }
+    
+    nav a {
+      font-family: 'GFS Neohellenic', serif;
+      text-decoration: none;
+      color: black;
+      font-size: 25px;
+      border-bottom: 2px solid transparent;
+    }
+    
+    nav a:hover {
+      color: #862f0a;
+      border-bottom: 2px solid #862f0a;
+    }
+    
+    #divine:hover {
+      color: #eab749;
+      font-family: 'Caesar Dressing', serif;
+      font-weight: bold;
+    }
+  
+    .icon img {
+      width: 60px;
+      height: auto;
+    }
+    
+    .main-container {
+      width: 1025;
+      margin: 0 auto;
+    }
+    
+    .Step-1 {
+      padding: 35px 40px;
+      margin: 20px auto;
+      box-sizing: border-box;
+      background-color: #fff8f2;
+    }
+    
+    .Step-1 h1 {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 45px;
+      margin: 20px;
+    }
+    
+    .Step-1 h3 {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      margin: 20px;
+      margin-bottom: 10px;
+    }
+    
+    .Step-1 hr {
+      border: none;
+      border-top: 2px solid black;
+      margin: 0;
+    }
+    
+    .delivery-option {
+      border-radius: 12px;
+      padding: 25px;
+      margin: 10px 18px;
+    }
+    
+    .delivery-option p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 25px;
+      margin: 10px;
+      margin-left: 0;
+    }
+    
+    .divine-notice {
+      display: block;
+      color: black;
+      text-decoration: none;
+      cursor: pointer;
+      background-color: #fff1e6;
+      border: 1px solid #862f0a;
+      border-radius: 10px;
+      text-align: center;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+      margin-top: 10px;
+      padding: 10px;
+    }
+    
+    .divine-notice:hover {
+      background-color: #862f0a;
+      color: #fff1e6;
+    }
+    
+    .option-heading {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      cursor: pointer;
+    }
+    
+    .option-heading h2 {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 35px;
+      margin: 0;
+    }
+    
+    .option-heading input {
+      width: 25px;
+      height: 25px;
+      accent-color: #862f0a;
+      cursor: pointer;
+    }
+    
+    .sender-information {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 25px 20px;
+    }
+    
+    .sender-information label {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+    }
+    
+    .sender-information input {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 18px;
+      padding: 12px;
+      border: 1px solid #b8a99e;
+      border-radius: 6px;
+      background-color: white;
+      margin-bottom: 12px;
+      box-sizing: border-box;
+    }
+    
+    .address-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px 25px;
+    }
+    
+    .address-grid div {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    
+    .shipment-information {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 25px 20px;
+    }
+    
+    .shipment-information label,
+    .shipment-information h2 {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+    }
+    
+    .shipment-information textarea {
+      width: 100%;
+      min-height: 120px;
+      padding: 12px;
+      box-sizing: border-box;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 18px;
+      border: 1px solid #b8a99e;
+      border-radius: 6px;
+      resize: vertical;
+    }
+    
+    .shipment-options {
+      display: flex;
+      gap: 35px;
+      margin-bottom: 15px;
+    }
+    
+    .shipment-options label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+    
+    .shipment-options input {
+      width: 20px;
+      height: 20px;
+      accent-color: #862f0a;
+      cursor: pointer;
+    }
+    
+    .protection-box {
+      background-color: #f2dfd0;
+      border: 1px solid #862f0a;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 10px 0;
+    }
+    
+    .protection-box label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+    
+    .protection-box input {
+      width: 20px;
+      height: 20px;
+      accent-color: #862f0a;
+    }
+    
+    .protection-box p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 18px;
+      margin-bottom: 0;
+    }
+    
+    footer {
+      width: 1200px;
+      background-color: #4d1905;
+      color: #fff1e6;
+      padding: 30px 0;
+      margin: 40px auto 0;
+    }
+    
+    .footer-container {
+      width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 100px;
+    }
+    
+    .footer-column {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: left;
+    }
+    
+    .footer-column h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 28px;
+      margin: 0 0 10px;
+      text-align: left;
+    }
+    
+    .footer-column a,
+    .footer-column p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      color: #fff1e6;
+      text-decoration: none;
+      margin: 0;
+    }
+    
+    .footer-column a {
+      align-self: flex-start;
+    }
+    
+    .footer-column a:hover {
+      color: #eab749;
+    }
+    
+    .footer-column:first-child {
+      padding-left: 100;
+    }
+    
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <nav>
+    <a href="index.html" class="icon">
+    <img src="web-icon.png" alt="Website icon placed in the top left corner as a shoe with wings.">
+    </a>
+    <a href="index.html">Home</a>
+    <a href="divine.html" id="divine">Divine</a>
+    <a href="demigod.html">Demigod</a>
+    <a href="im.html">Iris Messages</a>
+  </nav>
+  
+  <div class="main-container">
+
+    <div class="Step-1">
+      <h1>Step 1. Choose Delivery Type</h1>
+      <h3>Select the option that best suits your shipment.</h3>
+    
+      <hr>
+    
+    <div class="delivery-option">
+      <label class="option-heading" for="standard">
+        <input type="radio" id="standard" name="delivery-type" value="standard">
+        <h2>Standard Delivery</h2>
+      </label>
+
+      <p>Reliable everyday delivery for packages, parcels, and correspondence.</p>
+    </div>
+    
+    <div class="delivery-option">
+      <label class="option-heading" for="express">
+        <input type="radio" id="express" name="delivery-type" value="express">
+        <h2>Express Delivery</h2>
+      </label>
+    
+      <p>In a hurry? Priority shipping for time sensitive deliveries. At the speed of Hermes himself!</p>
+    </div>
+    
+    <div class="delivery-option">
+      <label class="option-heading" for="special">
+        <input type="radio" id="special" name="delivery-type" value="special">
+        <h2>Special Delivery</h2>
+      </label>
+    
+        <p>For unusual cargo and other items requiring special handling.</p>
+            <a href="mailto:haabukar@uwaterloo.ca" class="divine-notice">
+              Reserved for divine clientele. If visible, please contact us →
+            </a>
+    </div>
+      
+    <div class="Step-2" id="step-2">
+      <h1>Step 2. Sender Information</h1>
+      <h3>Fill in the information.</h3>
+    
+      <hr>
+    
+    <div class="sender-information">
+
+      <label for="sender-name">Full Name</label>
+      <input type="text" id="sender-name" name="sender-name" placeholder="Enter your full name">
+
+      <label for="sender-email">Email Address</label>
+      <input type="email" id="sender-email" name="sender-email" placeholder="Enter your email address">
+
+      <label for="pickup-address">Address</label>
+      <input type="text" id="pickup-address" name="pickup-address" placeholder="Enter your address">
+
+      <label for="unit">Apartment / Building / Unit Number (Optional)</label>
+      <input type="text" id="unit" name="unit" placeholder="Enter your unit number">
+
+        <div class="address-grid">
+
+          <div>
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" placeholder="Enter your city">
+          </div>
+
+          <div>
+            <label for="region">Province / State / Region</label>
+            <input type="text" id="region" name="region" placeholder="Enter your province, state, or region">
+          </div>
+
+          <div>
+            <label for="country">Country</label>
+            <input type="text" id="country" name="country" placeholder="Enter your country">
+          </div>
+
+          <div>
+            <label for="postal-code">Postal Code / ZIP Code</label>
+            <input type="text" id="postal-code" name="postal-code" placeholder="Enter your postal or ZIP code">
+          </div>
+      </div>
+  </div>
+  </div>      
+  
+    <div class="Step-3">
+      <h1>Step 3. Recipient Information</h1>
+      <h3>Enter the recipient's delivery information.</h3>
+
+    <hr>
+
+      <div class="sender-information">
+
+        <label for="recipient-name">Full Name</label>
+        <input type="text" id="recipient-name" name="recipient-name" placeholder="Enter recipient's full name">
+
+        <label for="dropoff-address">Street Address</label>
+        <input type="text" id="dropoff-address" name="dropoff-address" placeholder="Enter recipient's street address">
+
+        <label for="recipient-unit">Apartment / Building / Unit Number (Optional)</label>
+        <input type="text" id="recipient-unit" name="recipient-unit" placeholder="Enter unit number">
+
+          <div class="address-grid">
+
+            <div>
+              <label for="recipient-city">City</label>
+              <input type="text" id="recipient-city" name="recipient-city" placeholder="Enter city">
+            </div>
+
+            <div>
+              <label for="recipient-region">Province / State / Region</label>
+              <input type="text" id="recipient-region" name="recipient-region" placeholder="Enter province, state, or region">
+            </div>
+
+            <div>
+              <label for="recipient-country">Country</label>
+              <input type="text" id="recipient-country" name="recipient-country" placeholder="Enter country">
+            </div>
+
+            <div>
+              <label for="recipient-postal-code">Postal Code / ZIP Code</label>
+              <input type="text" id="recipient-postal-code" name="recipient-postal-code" placeholder="Enter postal or ZIP code">
+            </div>
+    </div>
+  </div>
+</div>
+    
+    <div class="Step-4">
+      <h1>Step 4. Shipment Details</h1>
+      <h3>Tell us a little more about your shipment.</h3>
+
+    <hr>
+
+      <div class="shipment-information">
+
+        <!-- Item Description -->
+        <label for="item-description">Item Description</label>
+        <textarea id="item-description" name="item-description"
+        placeholder="Describe the contents of your shipment..."></textarea>
+
+        <!-- Package Size -->
+        <h2>Package Size</h2>
+
+        <div class="shipment-options">
+          <label>
+            <input type="radio" name="package-size" value="small">
+          Small
+          </label>
+
+          <label>
+            <input type="radio" name="package-size" value="medium">
+          Medium
+          </label>
+
+          <label>
+            <input type="radio" name="package-size" value="large">
+            Large
+          </label>
+        </div>
+
+        <!-- Packaging Type -->
+        <h2>Packaging Type</h2>
+
+        <div class="shipment-options">
+          <label>
+            <input type="radio" name="package-type" value="parcel">
+            Parcel
+          </label>
+
+          <label>
+            <input type="radio" name="package-type" value="letter">
+            Letter
+          </label>
+        </div>
+
+        <!-- Additional Protection -->
+        <div class="protection-box">
+          <label>
+            <input type="checkbox" name="additional-protection">
+            **Additional Protection**
+          </label>
+          <p>Request extra care and protection for fragile or valuable shipments.</p>
+        </div>
+
+        <!-- Special Instructions -->
+        <label for="special-instructions">Special Instructions (Optional)</label>
+          <textarea id="special-instructions" name="special-instructions" placeholder="Any additional delivery instructions?"></textarea>
+  </div>
+</div>
+    
+  </div>
+  </div>    
+  <footer>
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <h2>Hermes Express</h2>
+        <a href="index.html">Home</a>
+        <a href="divine.html">Divine</a>
+        <a href="demigod.html">Demigod</a>
+        <a href="im.html">Iris Messages</a>
+      </div>
+
+      <div class="footer-column">
+        <h2>Contact</h2>
+        <p>Location: [Censored]</p>
+        <p>Phone: (000) 000-0000</p>
+        <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
+      </div>
+
+    </div>
+  </footer>
+  
+  <script>
+  document.getElementById("standard").addEventListener("click", function() {
+    document.getElementById("step-2").scrollIntoView({ behavior: "smooth" });
+  });
+
+  document.getElementById("express").addEventListener("click", function() {
+    document.getElementById("step-2").scrollIntoView({ behavior: "smooth" });
+  });
+
+  document.getElementById("special").addEventListener("click", function() {
+    window.location.href = "divine.html";
+  });
+  </script>
+</body>
+</html>

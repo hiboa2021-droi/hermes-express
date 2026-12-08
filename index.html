@@ -1,1 +1,404 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="EN-CA">
+<head>
+  <meta charset="UTF-8">
+  <title>Hermes Express</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    
+    body {
+      background-color: #fff1e6;
+      margin: 0;
+    }
+    
+    .container {
+      width: 1200px;
+      margin: 0 auto;
+    }
+    
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 80px;
+      padding: 20px;
+    }
+    
+    nav a {
+      font-family: 'GFS Neohellenic', serif;
+      text-decoration: none;
+      color: black;
+      font-size: 25px;
+      border-bottom: 2px solid transparent;
+    }
+    
+    nav a:hover {
+      color: #862f0a;
+      border-bottom: 2px solid #862f0a;
+    }
+    
+    h1 {
+      font-size: 70;
+      font-family: 'Caesar Dressing', serif;
+    }
+    
+    .hero-container {
+      color: #fff1e6;
+      text-align: center;
+      background-color: #862f0a;
+      border-radius: 0px;
+      padding: 20;
+      margin: 0 auto;
+      font-family: 'GFS Neohellenic', serif;
+    }
+    
+    #divine:hover {
+      color: #eab749;
+      font-family: 'Caesar Dressing', serif;
+      font-weight: bold;
+    }
+  
+    .icon img {
+      width: 60px;
+      height: auto;
+    }
+    
+    .title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+    
+    .title-logo {
+      width: 150px;
+      height: 150px;
+      display: inline-block;
+      background-color: #fff1e6;
+      -webkit-mask: url("logo.png") center / contain no-repeat;
+      mask: url("logo.png") center / contain no-repeat;
+    }
+    
+    .slogan {
+      font-size: 28px;
+      font-weight: normal;
+      margin-top: -20px;
+    }
+    
+    .slogan .one,
+    .slogan .two {
+      display: block;
+    }
+    
+    .slogan .two {
+      margin-left: 300px;
+      margin-top: 0px;
+    }
+    
+    .emphasis {
+      font-family: 'Caesar Dressing', serif;
+    }
+    
+    .blurb {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      align-items: center;
+      gap: 50px;
+      margin: 40px;
+      border-bottom: 3px solid black;
+      border-top: 3px solid black;
+    }
+    
+    .blurb img {
+      width: 250px;
+      height: auto;
+    }
+    
+    .blurb p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+      line-height: 1.5;
+      text-align: center;
+    }
+    
+    .main-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+    
+    .service {
+      padding: 15px;
+      margin: 40px;
+      background-color: #fff8f2;
+      border: 1px solid #e5cbb8;
+      border-radius: 10px;
+      text-align: center;
+      line-height: 1.5;
+    }
+    
+    .service img {
+      width: 250px;
+      height: 225px;
+    }
+    
+    .service h3 {
+      font-family: 'Caudex', serif;
+    }
+    
+    .service p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+    }
+    
+    .tracking {
+      display: block;
+      background-color: #f5e4d6;
+      height: 45px;
+      padding: 5px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: black;
+    }
+    
+    .tracking p {
+      margin-top: 5px;
+    }
+    
+    .tracking:hover {
+      background-color: #862f0a;
+      color: #f5e4d6;
+    }
+    
+    h2 {
+      font-family: 'Caudex', serif;
+      font-size: 30px;
+      text-align: center;
+    }
+    
+    .special-holiday {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      margin: 40px;
+      padding: 30px;
+      gap: 200px;
+      background-color: #fff8f2;
+      border: 1px solid #e5cbb8;
+      border-radius: 10px;
+    }
+    
+    .special-holiday img {
+      width: 400px;
+      height: auto;
+    }
+    
+    .special-holiday h3 {
+      font-size: 50px;
+      font-family: 'Caudex', serif;
+    }
+    
+    .special-holiday p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 30px;
+    }
+    
+    .start {
+      background-color: #fff8f2;
+      border: 1px solid #e5cbb8;
+      border-radius: 20px;
+      margin: 100px;
+      padding: 30px;
+      text-align: center;
+      margin-top: 55px; 
+    }
+    
+    .start h3 {
+      font-family: 'Caudex', serif;
+      font-size: 25px;
+    }
+    
+    .start p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 25px;
+      margin-top: 5px;
+    }
+    
+    .arrange {
+      display: block;
+      background-color: #f5e4d6;
+      height: 50px;
+      padding: 5px;
+      border-radius: 8px;
+      width: 100%;
+      text-decoration: none;
+      color: black;
+    }
+    
+    .arrange:hover {
+      background-color: #862f0a;
+      color: #f5e4d6;
+    }
+    
+    footer {
+      width: 1200px;
+      background-color: #4d1905;
+      color: #fff1e6;
+      padding: 30px 0;
+      margin: 40px auto 0;
+    }
+    
+    .footer-container {
+      width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 100px;
+    }
+    
+    .footer-column {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: left;
+    }
+    
+    .footer-column h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 28px;
+      margin: 0 0 10px;
+      text-align: left;
+    }
+    
+    .footer-column a,
+    .footer-column p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      color: #fff1e6;
+      text-decoration: none;
+      margin: 0;
+    }
+    
+    .footer-column a:hover {
+      color: #eab749;
+    }
+    
+    .footer-column:first-child {
+      padding-left: 100;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+
+  <nav>
+    <a href="index.html" class="icon">
+    <img src="web-icon.png" alt="Website icon placed in the top left corner as a shoe with wings.">
+    </a>
+    
+    <a href="index.html">Home</a>
+    <a href="divine.html" id="divine">Divine</a>
+    <a href="demigod.html">Demigod</a>
+    <a href="im.html">Iris Messages</a>
+  </nav>
+  <div class="hero-container">
+    
+  <div class="title">
+  <span class="title-logo" role="img" aria-label="Hermes' staff, the caduceus"></span>
+  <h1>Hermes Express</h1>
+  </div>
+  
+  <h2 class="slogan">
+  <span class="one">Your Trusted <span class="emphasis">Messenger</span> . . .</span>
+  <span class="two">Between <span class="emphasis">Worlds</span></span>
+  </h2>
+  
+  </div>
+  
+  <div class="blurb">
+  <img src="blurb.png" alt="Icon of Hermes flying/running.">
+  <p>
+  Need something delivered? Leave it to us! From everyday parcels to messages bound for Olympus,<br> Hermes Express gets your deliveries where they need to be. Faster than you can say "Hermes!"
+  </p>
+  </div>
+  
+  <h2>
+    Our Services
+  </h2>
+  
+  <div class="main-container">
+  
+  <div class="service">
+  <img src="p+p.png" alt="Package with wings moving forward.">
+  <h3>Packaging and Perparation</h3>
+  <p>We provide packaging materials and prepare<br> your shipments for safe delivery.</p>
+  </div>
+  
+  <div class="service">
+  <img src="c+d.png" alt="Handling a package between people.">
+  <h3>Collection and Delivery</h3>
+  <p>We'll collect your packages from your chosen location<br> and deliver them directly to their destination.</p>
+  </div>
+  
+  <div class="service">
+  <img src="a+p.png" alt="Package with a sheild to represent protection.">
+  <h3>Additional Protection</h3>
+  <p>Extra security and protective packaging for<br> valuable or fragile shipments.</p>
+  </div>
+  
+  <div class="service">
+  <img src="track.jpg" alt="Person following a zigzag line to different locations.">
+  <h3>Delivery Tracking</h3>
+  <p>Track your mail across the world.</p>
+    <a href="tracking-page.html" class="tracking">
+  <p>Track your package →</p>
+    </a>
+  </div>
+  </div>
+  
+  <div class="special-holiday">
+  <img src="holiday.jpg" alt="Snow globe of houses in winter with a christmas tree outside, sitting on a windowsill.">
+    <div>
+  <h3>Holiday Shipping</h3>
+  <p>Christman time is coming!</p>
+  <p>Send gifts and packages to friends and family, wherever they may be.</p>
+  <p>Happy Holidays!</p>
+    </div>
+  </div>
+  
+  <div class="start">
+  <h3>
+    Ready to send something?<br>
+    Let Hermes Express take care of it!
+  </h3>
+
+    <a href="delivery.html" class="arrange">
+  <p>Arrange a Delivery →</p>
+    </a>
+  </div>
+  </div>
+  
+    <footer>
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <h2>Hermes Express</h2>
+        <a href="index.html">Home</a>
+        <a href="divine.html">Divine</a>
+        <a href="demigod.html">Demigod</a>
+        <a href="im.html">Iris Messages</a>
+      </div>
+
+      <div class="footer-column">
+        <h2>Contact</h2>
+        <p>Location: [Censored]</p>
+        <p>Phone: (000) 000-0000</p>
+        <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>
