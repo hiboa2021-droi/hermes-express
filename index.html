@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <title>Hermes Express</title>
   <style>
+    /*AI assistance (ChatGPT): Asked how to have fonts appear universally and it explained how to import and use Google Fonts through CSS. The fonts require internet connection to be loaded.*/
     @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&display=swap');
     @import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&display=swap');
@@ -73,6 +74,7 @@
       text-shadow: 4px 4px 0px #4d1905;
     }
     
+    /* AI assistance (ChatGPT): Asked how to change the colour or the img in css. Helped implement and explain CSS masking to recolour the logo while preserving its original shape, using background-color. */
     .title-logo {
       width: 150px;
       height: 150px;
@@ -124,6 +126,7 @@
       text-align: center;
     }
     
+    /* AI assistance (ChatGPT): Asked for help to organize the grid after struggling. Helped and explained how CSS Grid works and troubleshot the arrangement, spacing, and alignment of the service cards. */
     .main-container {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -179,6 +182,7 @@
       text-align: center;
     }
     
+    /* AI assistance (ChatGPT): Asked for help aligning the image with the text. Helped troubleshoot the two-column grid layout used to position the image and text beside each other. */
     .special-holiday {
       display: grid;
       grid-template-columns: 300px 1fr;
@@ -203,6 +207,44 @@
     .special-holiday p {
       font-family: 'GFS Neohellenic', serif;
       font-size: 30px;
+    }
+    
+    .delivery-options {
+      margin: 50px 35px;
+      text-align: center;
+    }
+    
+    .delivery-options h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 32px;
+      color: #4d1905;
+    }
+    
+    .delivery-options p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+    }
+    
+    .delivery-options table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 25px;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+    }
+    
+    .delivery-options th {
+      background-color: #4d1905;
+      color: #fff1e6;
+      padding: 15px;
+      border: 2px solid #eab749;
+    }
+    
+    .delivery-options td {
+      background-color: #f2dfd0;
+      color: #4d1905;
+      padding: 15px;
+      border: 2px solid #eab749;
     }
     
     .start {
@@ -242,6 +284,7 @@
       color: #f5e4d6;
     }
     
+    
     footer {
       width: 1200px;
       background-color: #4d1905;
@@ -250,6 +293,7 @@
       margin: 40px auto 0;
     }
     
+    /* AI assistance (ChatGPT): Asked for help aligning and centering the columns and positioning the links correctly. Helped explain CSS Grid and Flexbox properties to arrange the footer columns and their contents. */
     .footer-container {
       width: 900px;
       margin: 0 auto;
@@ -281,6 +325,13 @@
       margin: 0;
     }
     
+    /* AI assistance (ChatGPT): Asked how to make only the footer link text
+   clickable instead of the entire row. Helped explain how align-self:
+   flex-start keeps the links from stretching across the column. */
+    .footer-column a {
+      align-self: flex-start;
+    }
+    
     .footer-column a:hover {
       color: #eab749;
     }
@@ -306,11 +357,17 @@
   </nav>
   <div class="hero-container">
     
+    <!-- AI assistance (ChatGPT): Asked how to use a span to display a logo
+     instead of using a regular image element. Helped explain how to connect
+     the span to CSS so the logo could be created using CSS masking. -->
   <div class="title">
-  <span class="title-logo" role="img" aria-label="Hermes' staff, the caduceus"></span>
+  <span class="title-logo" role="img" label="Hermes' staff, the caduceus"></span>
   <h1>Hermes Express</h1>
   </div>
   
+  <!-- AI assistance (ChatGPT): Asked how to style specific words within a heading.
+     Helped explain how to use span elements and classes to apply different
+     styling without affecting the entire heading. -->
   <h2 class="slogan">
   <span class="one">Your Trusted <span class="emphasis">Messenger</span> . . .</span>
   <span class="two">Between <span class="emphasis">Worlds</span></span>
@@ -333,7 +390,7 @@
   
   <div class="service">
   <img src="p+p.png" alt="Package with wings moving forward.">
-  <h3>Packaging and Perparation</h3>
+  <h3>Packaging and Preparation</h3>
   <p>We provide packaging materials and prepare<br> your shipments for safe delivery.</p>
   </div>
   
@@ -363,11 +420,42 @@
   <img src="holiday.jpg" alt="Snow globe of houses in winter with a christmas tree outside, sitting on a windowsill.">
     <div>
   <h3>Holiday Shipping</h3>
-  <p>Christman time is coming!</p>
+  <p>Christmas time is coming!</p>
   <p>Send gifts and packages to friends and family, wherever they may be.</p>
   <p>Happy Holidays!</p>
     </div>
   </div>
+    
+    <div class="delivery-options">
+  <h2>Our Delivery Options</h2>
+  <p>Whatever the occasion, we've got a delivery option for you!</p>
+
+  <table>
+    <tr>
+      <th>Delivery Type</th>
+      <th>Estimated Delivery</th>
+      <th>Description</th>
+    </tr>
+
+    <tr>
+      <td>Standard</td>
+      <td>3–5 business days</td>
+      <td>For your everyday deliveries.</td>
+    </tr>
+
+    <tr>
+      <td>Express</td>
+      <td>1–2 business days</td>
+      <td>When your package just can't wait.</td>
+    </tr>
+
+    <tr>
+      <td>Special</td>
+      <td>Divine timing</td>
+      <td>For our more distinguished clients.</td>
+    </tr>
+  </table>
+</div>
   
   <div class="start">
   <h3>
@@ -394,8 +482,7 @@
 
       <div class="footer-column">
         <h2>Contact</h2>
-        <p>Location: [Censored]</p>
-        <p>Phone: (000) 000-0000</p>
+        <p>Location: 20 W 34th St., New York, NY 10001, United States 600th Floor</p>
         <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
       </div>
 

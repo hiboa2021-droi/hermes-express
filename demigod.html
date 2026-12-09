@@ -55,6 +55,8 @@
       height: auto;
     }
     
+    /* AI assistance (ChatGPT): Asked for help troubleshooting the heading
+   position and size over the hero image. */
     .demigod-hero {
       position: relative;
       width: 1200px;
@@ -128,6 +130,8 @@
       color: #4d1905;
     }
     
+    /* AI assistance (ChatGPT): Asked for help troubleshooting the grid
+   layout, column spacing, and card alignment. */
     .affiliation-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -177,6 +181,9 @@
       padding: 50px;
     }
     
+    /* AI assistance (ChatGPT): Asked how to position the text input and button
+   beside each other and align them neatly. Helped explain and troubleshoot how Flexbox,
+   justify-content, align-items, and gap control their arrangement. */
     .other-input {
       display: flex;
       align-items: center;
@@ -296,6 +303,10 @@
       margin: 0;
     }
     
+    .footer-column a {
+      align-self: flex-start;
+    }
+    
     .footer-column a:hover {
       color: #eab749;
     }
@@ -338,6 +349,9 @@
         <h2>Choose Your Affiliation</h2>
         <p>Where do you call home, demigod?</p>
 
+        <!-- AI assistance (ChatGPT): Asked how to structure the affiliation cards
+     and include a text input and button in the Other card. Helped explain and troubleshoot
+     organizing these elements using nested divs and button elements. -->
       <div class="affiliation-grid">
 
         <div class="affiliation-card">
@@ -395,8 +409,7 @@
 
       <div class="footer-column">
         <h2>Contact</h2>
-        <p>Location: [Censored]</p>
-        <p>Phone: (000) 000-0000</p>
+        <p>Location: 20 W 34th St., New York, NY 10001, United States 600th Floor</p>
         <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
       </div>
       
@@ -404,12 +417,19 @@
   </footer>
   
   <script>
+    // AI assistance (ChatGPT): Asked how to make the entire affiliation card
+    // trigger the pop-up when clicked. Helped explain how event listeners detect
+    // clicks and how closest() checks whether the click happened inside a card,
+    // including when a smaller element within it was clicked.
       document.querySelector(".affiliation-grid").addEventListener("click", function(event) {
         if (event.target.closest(".affiliation-card")) {
       document.getElementById("final-popup").style.display = "flex";
       }
     });
 
+    // AI assistance (ChatGPT): Asked how to make the button close the pop-up
+    // and return visitors to the homepage. Helped explain how addEventListener()
+    // detects a click and how window.location.href redirects to another page.
       document.getElementById("final-close").addEventListener("click", function() {
       window.location.href = "index.html";
     });

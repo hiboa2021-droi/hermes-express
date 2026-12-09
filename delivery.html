@@ -113,6 +113,8 @@
       color: #fff1e6;
     }
     
+    /* AI assistance (ChatGPT): Asked for help troubleshooting aligning the radio buttons
+   beside the delivery option headings using Flexbox. */
     .option-heading {
       display: flex;
       align-items: center;
@@ -156,6 +158,8 @@
       box-sizing: border-box;
     }
     
+    /* AI assistance (ChatGPT): Asked for help troubleshooting arranging the address fields
+   into two columns using CSS Grid. */
     .address-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -193,6 +197,10 @@
       resize: vertical;
     }
     
+    /* AI assistance (ChatGPT): Asked how to arrange the package size
+   and packaging type radio button options beside each other.
+   Helped explain and troubleshoot how Flexbox, align-items, and gap control
+   their alignment and spacing. */
     .shipment-options {
       display: flex;
       gap: 35px;
@@ -213,6 +221,8 @@
       cursor: pointer;
     }
     
+    /* AI assistance (ChatGPT): Asked for help styling and aligning
+   the checkbox and its description inside a box. */
     .protection-box {
       background-color: #f2dfd0;
       border: 1px solid #862f0a;
@@ -424,7 +434,9 @@
       <h3>Fill in the information.</h3>
     
       <hr>
-    
+      
+    <!-- AI assistance (ChatGPT): Asked how to use input elements to collect
+     information such as names, email addresses, and addresses. -->
     <div class="sender-information">
 
       <label for="sender-name">Full Name</label>
@@ -469,7 +481,9 @@
       <h3>Enter the recipient's delivery information.</h3>
 
     <hr>
-
+      
+      <!-- AI assistance (ChatGPT): Asked how to use input elements to collect
+     information such as names, email addresses, and addresses. -->
       <div class="sender-information">
 
         <label for="recipient-name">Full Name</label>
@@ -516,6 +530,8 @@
 
         <!-- Item Description -->
         <label for="item-description">Item Description</label>
+        <!-- AI assistance (ChatGPT): Asked how to create larger text fields
+     using textarea elements for item descriptions and special instructions. -->
         <textarea id="item-description" name="item-description"
         placeholder="Describe the contents of your shipment..."></textarea>
 
@@ -606,14 +622,15 @@
 
       <div class="footer-column">
         <h2>Contact</h2>
-        <p>Location: [Censored]</p>
-        <p>Phone: (000) 000-0000</p>
+        <p>Location: 20 W 34th St., New York, NY 10001, United States 600th Floor</p>
         <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
       </div>
 
     </div>
   </footer>
   
+  <!--AI assistance (ChatGPT): Asked how to make the delivery options
+    scroll to the form or redirect to the Divine page when selected.-->
   <script>
   document.getElementById("standard").addEventListener("click", function() {
     document.getElementById("step-2").scrollIntoView({ behavior: "smooth" });
@@ -629,11 +646,14 @@
   </script>
   
   <script>
+    // AI assistance (ChatGPT): Asked how to make the form display a
+    // confirmation popup after submission. Helped explain preventDefault()
+    // to stop the page from refreshing and reset() to clear the form fields.
   document.getElementById("delivery-form").addEventListener("submit", function(event) {
     event.preventDefault();
 
     this.reset();
-
+    
     document.getElementById("submit-popup").style.display = "block";
   });
 

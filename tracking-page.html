@@ -55,6 +55,9 @@
       height: auto;
     }
     
+    /* AI assistance (ChatGPT): Asked how to position the tracking box
+   in the centre of the map image. Helped explain relative and absolute
+   positioning, along with transform and translate. */
     .map-container {
       position: relative;
       width: 100%;
@@ -81,6 +84,9 @@
       text-align: center;
     }
     
+    /* AI assistance (ChatGPT): Asked how to position the tracking input
+   and button beside each other. Helped explain and troubleshoot CSS Grid arrangements 
+  and turning them into separate columns. */
     .tracking-input {
       display: grid;
       grid-template-columns: 1fr auto;
@@ -107,6 +113,8 @@
       cursor: pointer;
     }
     
+    /* AI assistance (ChatGPT): Asked how to position the popup in the
+   centre of the map, replacing the tracking box when activated. Helped troubleshoot and rework my style code.*/
     .track-popup {
       display: none;
       position: absolute;
@@ -188,6 +196,10 @@
       margin: 0;
     }
     
+    .footer-column a {
+      align-self: flex-start;
+    }
+    
     .footer-column a:hover {
       color: #eab749;
     }
@@ -233,20 +245,19 @@
     
 </div>
   <script>
+    // AI assistance (ChatGPT): Asked for help troubleshooting making the Track button
+    // clear the input and display the popup.
   document.getElementById("track-button").addEventListener("click", function() {
-
     document.getElementById("track-number").value = "";
-
     document.getElementById("track-box").style.display = "none";
-
     document.getElementById("track-popup").style.display = "block";
 
   });
-
+    
+    // AI assistance (ChatGPT): Asked for help troubleshooting making the X button
+    // close the popup and bring back the tracking box.
   document.getElementById("close-popup").addEventListener("click", function() {
-
     document.getElementById("track-popup").style.display = "none";
-
     document.getElementById("track-box").style.display = "block";
 
   });
@@ -265,8 +276,7 @@
 
       <div class="footer-column">
         <h2>Contact</h2>
-        <p>Location: [Censored]</p>
-        <p>Phone: (000) 000-0000</p>
+        <p>Location: 20 W 34th St., New York, NY 10001, United States 600th Floor</p>
         <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
       </div>
 

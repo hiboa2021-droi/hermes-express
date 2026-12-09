@@ -69,6 +69,9 @@
       object-fit: cover;
     }
     
+    /* AI assistance (ChatGPT): Asked how to position the heading over the hero image
+   and make it larger without changing the image size. Helped explain and troubleshoot absolute
+   positioning, transform, and scaling. */
     .divine-hero h1 {
       position: absolute;
       top: 50%;
@@ -81,6 +84,9 @@
       text-shadow: 1px 1px 0px #e7b749;
     }
     
+    /* AI assistance (ChatGPT): Asked how to arrange the god cards into three
+   columns with equal spacing. Helped explain and troubleshoot CSS Grid and how repeat(),
+   1fr, and gap work together. */
     .god-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -109,6 +115,8 @@
       margin: 15px 0 0;
     }
     
+    /* AI assistance (ChatGPT): Asked how to make the god cards move slightly
+   when hovered over. Helped explain the transform and transition properties. */
     .god-card {
       transition: transform 0.2s ease;
     }
@@ -117,6 +125,10 @@
       transform: translateY(-5px);
     }
     
+    /* AI assistance (ChatGPT): Asked how to create a pop-up that appears in the
+   middle of the screen with a dark overlay behind it. Helped explain and troubleshoot fixed
+   positioning, Flexbox alignment, and how z-index controls which elements
+   appear in front of or behind others. */
     .popup-overlay {
       display: none;
       position: fixed;
@@ -175,6 +187,8 @@
       color: #4d1905;
     }
     
+    /* AI assistance (ChatGPT): Asked how to position an X button in the
+   top-right corner of the pop-up. Helped troubleshoot absolute positioning. */
     .popup-close {
       position: absolute;
       top: 10px;
@@ -228,6 +242,10 @@
       color: #fff1e6;
       text-decoration: none;
       margin: 0;
+    }
+    
+    .footer-column a {
+      align-self: flex-start;
     }
     
     .footer-column a:hover {
@@ -325,7 +343,10 @@
     </div>
     
   </div>
-    
+  
+      <!-- AI assistance (ChatGPT): Asked how to add buttons to the pop-ups that
+     perform different actions when clicked. Helped explain how button IDs
+     allow JavaScript to identify each button and respond to its clicks. -->
   <!-- First Pop-up -->
   <div class="popup-overlay" id="access-popup">
     <div class="popup-box">
@@ -364,8 +385,7 @@
 
       <div class="footer-column">
         <h2>Contact</h2>
-        <p>Location: [Censored]</p>
-        <p>Phone: (000) 000-0000</p>
+        <p>Location: 20 W 34th St., New York, NY 10001, United States 600th Floor</p>
         <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
       </div>
 
@@ -373,6 +393,10 @@
   </footer>
   <script>
   // Show the first pop-up when a god's card is clicked
+    // AI assistance (ChatGPT): Asked how to make the entire god card clickable
+    // instead of only its image or heading. Helped explain how event listeners
+    // detect clicks and how closest() checks whether the click happened inside
+    // a god card, even if a smaller element within it was clicked.
   document.querySelector(".god-grid").addEventListener("click", function(event) {
     if (event.target.closest(".god-card")) {
       document.getElementById("access-popup").style.display = "flex";
@@ -380,17 +404,27 @@
   });
 
   // Clicking No returns to the homepage
+    // AI assistance (ChatGPT): Asked how to send visitors back to the homepage
+    // when they click No. Helped explain how window represents the browser,
+    // location refers to its current URL, and changing href redirects to another page.
   document.getElementById("no-button").addEventListener("click", function() {
     window.location.href = "index.html";
   });
 
   // Clicking Yes opens the second pop-up
+    // AI assistance (ChatGPT): Asked how to switch between two pop-ups after
+    // clicking Yes. Helped explain how getElementById() finds each pop-up by its
+    // ID and how changing style.display hides one and shows the other.
   document.getElementById("yes-button").addEventListener("click", function() {
     document.getElementById("access-popup").style.display = "none";
     document.getElementById("nice-try-popup").style.display = "flex";
   });
 
   // Clicking X on the second pop-up takes the visitor to the demigod page
+    // AI assistance (ChatGPT): Asked how to make the X button take visitors
+    // to the demigod page when clicked. Helped explain how addEventListener()
+    // detects a click on the button and how window.location.href changes
+    // the browser's current page.
   document.getElementById("nice-try-close").addEventListener("click", function() {
     window.location.href = "demigod.html";
   });
