@@ -55,9 +55,221 @@
       height: auto;
     }
     
+    .iris-hero {
+      width: 1200px;
+      height: 450px;
+      position: relative;
+      overflow: hidden;
+    }
     
+    .iris-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: blur(2px) opacity(80%);
+    }
     
+    .iris-hero h1 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -100%);
+      font-family: 'Caesar Dressing', serif;
+      font-size: 65px;
+      color: #4d1905;
+      text-shadow: 2px 2px 5px #eab749;
+      white-space: nowrap;
+    }
     
+    .iris-intro,
+    .fleecy-intro {
+      padding: 30px 60px;
+      margin: 20px 35px;
+      text-align: center;
+    }
+    
+    .iris-intro h2,
+    .fleecy-intro h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 32px;
+      color: #4d1905;
+    }
+    
+    .iris-intro p,
+    .fleecy-intro p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+      line-height: 1.5;
+    }
+    
+    .iris-intro a,
+    .fleecy-intro a {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      color: #862f0a;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+    
+    .iris-intro a:hover,
+    .fleecy-intro a:hover {
+      color: #eab749;
+      border-bottom: 1px solid #eab749;
+    }
+    
+    hr {
+      border: none;
+      border-top: 1px solid #862f0a;
+      margin: 20px 35px;
+    }
+    
+    .step {
+      width: 65%;
+      padding: 15px 30px;
+      margin: 25px auto;
+      text-align: left;
+    }
+    
+    .step h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 30px;
+      color: #4d1905;
+    }
+    
+    .step p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 21px;
+      line-height: 1.5;
+    }
+    
+    .fleecy-tip {
+      background-color: #f2dfd0;
+      border: 2px solid #eab749;
+      border-radius: 12px;
+      padding: 30px 50px;
+      margin: 40px 35px;
+      text-align: center;
+    }
+    
+    .fleecy-tip h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 32px;
+      color: #4d1905;
+    }
+    
+    .fleecy-tip p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 21px;
+      line-height: 1.5;
+    }
+    
+    .fleecy-button {
+      text-align: center;
+      margin: 30px 0 50px;
+    }
+    
+    .fleecy-button button {
+      padding: 15px 30px;
+      background-color: #862f0a;
+      color: #fff1e6;
+      border: 2px solid #eab749;
+      border-radius: 8px;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+      cursor: pointer;
+    }
+    
+    .fleecy-button button:hover {
+      background-color: #eab749;
+      color: #4d1905;
+    }
+    
+    .final-popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+    
+    .final-popup-box {
+      width: 550px;
+      padding: 35px;
+      background-color: #862f0a;
+      color: #fff1e6;
+      border: 2px solid #eab749;
+      border-radius: 12px;
+      text-align: center;
+    }
+    
+    .final-popup-box h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 35px;
+      color: #eab749;
+    }
+    
+    .final-popup-box h3 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 25px;
+      color: #eab749;
+    }
+    
+    .final-popup-box p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      line-height: 1.5;
+    }
+    
+    .guide-button {
+      display: inline-block;
+      padding: 10px 25px;
+      margin: 10px 0;
+      background-color: #fff1e6;
+      color: #4d1905;
+      border: 1px solid #eab749;
+      border-radius: 6px;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    
+    .guide-button:hover {
+      background-color: #eab749;
+      color: #4d1905;
+    }
+    
+    .final-popup-box a {
+      color: #eab749;
+    }
+    
+    .final-popup-box a:hover {
+      color: #fff1e6;
+    }
+    
+    .final-popup-box {
+      position: relative;
+    }
+    
+    #final-close {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 30px;
+      font-weight: bold;
+      color: #fff1e6;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    
+    #final-close:hover {
+      color: #eab749;
+    }
     
     footer {
       width: 1200px;
@@ -121,22 +333,97 @@
     <a href="im.html">Iris Messages</a>
   </nav>
   
+  <div class="iris-hero">
+    <img src="rainbow.png" alt="A woman(Iris) reaching upwards towards a rainbow arching over her head in the sky.">
+    <h1>Iris Messaging: Guide</h1>
+  </div>
   
-  <h1>
-    How To: Guide to Iris Messaging
-  </h1>
- </div> 
+  <section class="iris-intro">
+    <h2>Meet Iris</h2>
+    <p>Meet Iris, the goddess of the rainbow and the divine messenger herself! She allows messages to travel across great distances in the blink of an eye. Without her, staying in touch with the rest of the world would be a little more difficult. We owe her quite a lot! </p>
+    <a href="https://riordan.fandom.com/wiki/Iris" target="_blank">Learn More About Iris</a>
+  </section>
+
+<hr>
+
+  <section class="fleecy-intro">
+    <h2>Meet Fleecy</h2>
+    <p>Meet Fleecy, our very own cloud nymph and Iris's trusted assistant! As Iris's right hand Fleecy manages all day-to-day connections and ensures satisfaction across the realm (when she can!), she's the one to turn to when things aren't quite going as planned. Just don't keep her waiting!</p>
+    <a href="https://riordan.fandom.com/wiki/Fleecy" target="_blank">Learn More About Fleecy</a>
+  </section>
+
+<hr>
+  
+  <section class="step step-right">
+    <div class="step-text">
+      <h2>Step 1. Find a Rainbow</h2>
+      <p>If there is none near you, make a small one with some Mist. A garden hose, fountain, or car wash nozzle are popular tools to use. Even showers or sinks are useful, but more difficult to produce a rainbow.</p>
+    </div>
+  </section>
+
+<hr>
+
+  <section class="step step-left">
+    <h2>Step 2. Toss an Offering</h2>
+    <p>Throw a golden drachma (or something else of value) through the rainbow and Mist.</p>
+  </section>
+
+<hr>
+
+  <section class="step step-right">
+    <h2>Step 3. Say the Prayer</h2>
+    <p>Say it out loud or think deeply (you need to concentrate!).</p>
+    <p><em>"Oh Iris, Goddess of the Rainbow, please accept my offering."</em></p>
+  </section>
+
+<hr>
+
+  <section class="step step-left">
+    <h2>Step 4. Who and Where</h2>
+    <p>Name the person you want to talk to and where they could be.</p>
+  </section>
+
+<hr>
+
+  <section class="step step-right">
+    <h2>To Hang Up</h2>
+    <p>When you're done, simply wave your hand through the Mist and break the connection.</p>
+  </section>
+    
+<hr>
+
+  <div class="fleecy-tip">
+    <h2>Sneaky Fleecy!</h2>
+    <p>As the handler of most IMs (Iris Messages), Fleecy can hook you up to faster, better, and sturdier connections.<br> With her direct   line, all you have to do is say:</p>
+    <p><em>"O Fleecy, do me a solid. Show me [name and location]."</em></p>
+  </div>
+  
+  <div class="fleecy-button">
+    <button type="button" id="fleecy-button">How Fleecy Can Do You a Solid</button>
+  </div>
+  
+  <div class="final-popup" id="final-popup">
+    <div class="final-popup-box">
+      <button type="button" id="final-close">&times;</button>
+      <h2>NOT AGAIN!</h2>
+
+      <p>Well, I suppose if you've made it this far,<br> you might actually belong here. Terrible way to find out, by the way.</p>
+
+      <p>Fortunately, we've prepared a very unofficial <a href="https://rickriordan.com/book/the-lightning-thief/" target="_blank">guide</a> to potentially being a demigod. You might want to give it a read before things get out of hand, this is a good place to stop.</p>
+
+      <p>Tip: Don't do what he did.</p>
+
+
+      <p class="popup-disclaimer">
+      Hermes Express is not responsible for monster attacks, unfortunate prophecies, or any other consequences of discovering your divine heritage. . .<br> Good Luck.
+      </p>
+    </div>
+</div>
   
   
   
   
-  
-  
-  
-  
-  
-  
-  
+  </div>
   <footer>
     <div class="footer-container">
 
@@ -157,5 +444,14 @@
 
     </div>
   </footer>
+  
+  <script>
+    document.getElementById("fleecy-button").addEventListener("click", function() {
+      document.getElementById("final-popup").style.display = "flex";
+    });
+    document.getElementById("final-close").addEventListener("click", function() {
+  document.getElementById("final-popup").style.display = "none";
+});
+  </script>
 </body>
 </html>
