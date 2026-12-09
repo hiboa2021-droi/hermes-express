@@ -298,6 +298,22 @@
       z-index: 1000;
     }
     
+    #close-submit-popup {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 30px;
+      font-weight: bold;
+      color: #fff1e6;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    
+    #close-submit-popup:hover {
+      color: #FFD166;
+    }
+    
     footer {
       width: 1200px;
       background-color: #4d1905;
@@ -394,12 +410,12 @@
     <div class="delivery-option">
       <label class="option-heading" for="special">
         <input type="radio" id="special" name="delivery-type" value="special">
-        <h2>Special Delivery</h2>
+        <h2>ἴδιος Delivery</h2>
       </label>
     
         <p>For unusual cargo and other items requiring special handling.</p>
             <a href="mailto:haabukar@uwaterloo.ca" class="divine-notice">
-              Reserved for divine clientele. If visible, please contact us →
+              Reserved for Θεῖος clientele. If visible, please contact us →
             </a>
     </div>
       
@@ -572,7 +588,7 @@
       <div class="submit-popup" id="submit-popup">
         <h2>Shipment Request Received</h2>
         <p>Thank you for choosing Hermes Express. Your delivery request has been received. We'll take it from here.</p>
-        <button type="button" id="close-submit-popup">Close</button>
+        <button type="button" id="close-submit-popup">&times;</button>
       </div>
       
   

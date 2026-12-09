@@ -55,10 +55,141 @@
       height: auto;
     }
     
+    .divine-hero {
+      position: relative;
+      width: 1200px;
+      height: 450px;
+      overflow: hidden;
+    }
     
+    .divine-hero img {
+      width: 100%;
+      height: 100%;
+      filter: blur(3px) opacity(75%);
+      object-fit: cover;
+    }
     
+    .divine-hero h1 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      font-family: 'Caesar Dressing', serif;
+      font-size: 65px;
+      color: #5d1005;
+      text-align: center;
+      transform: translate(-50%, -100%) scaleX(2.15) scaleY(3.2);
+      text-shadow: 1px 1px 0px #e7b749;
+    }
     
+    .god-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin: 50px 0;
+    }
     
+    .god-card {
+      background-color: #f2dfd0;
+      border: 2px solid #eab749;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+    }
+    
+    .god-card img {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+    }
+
+    .god-card h3 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 25px;
+      color: #4d1905;
+      margin: 15px 0 0;
+    }
+    
+    .god-card {
+      transition: transform 0.2s ease;
+    }
+    
+    .god-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .popup-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+    
+    .popup-box {
+      position: relative;
+      width: 500px;
+      padding: 35px;
+      box-sizing: border-box;
+      background-color: #862f0a;
+      color: #fff1e6;
+      border: 2px solid #4d1905;
+      border-radius: 15px;
+      text-align: center;
+    }
+    
+    .popup-box h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 40px;
+    }
+    
+    .popup-box p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+    }
+
+    .popup-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 25px;
+    }
+    
+    .popup-buttons button {
+      background-color: #4d1905;
+      color: #fff1e6;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      padding: 10px 30px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    
+    .popup-buttons button:hover {
+      background-color: #eab749;
+      color: #4d1905;
+    }
+    
+    .popup-close {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 30px;
+      font-weight: bold;
+      color: #fff1e6;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    
+    .popup-close:hover {
+      color: #FFD166;
+    }
     
     footer {
       width: 1200px;
@@ -122,20 +253,104 @@
     <a href="im.html">Iris Messages</a>
   </nav>
   
-  
-  <h1>
-    Divine Page (for gods/dieties only)
-  </h1>
+  <div class="divine-hero">
+    <img src="Hero.png" alt="Mount Olympus overview.">
+    <h1>Θεῖον ἄγγελμα</h1>
+  </div>
+   
+  <div class="god-grid">
+    <div class="god-card">
+      <img src="zeus.jpg" alt="Zeus' symbol, a lightning bolt/eagle.">
+      <h3>Διὸς Ἄγγελμα</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="poseidon.jpg" alt="Poseidon's symbol, a trident/horse.">
+      <h3>Ποσειδῶνος Ἄγγελμα</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="hades.jpg" alt="Hades' symbol, a bident/cypress tree.">
+      <h3>Ἅιδου Ἄγγελμα</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="hera.jpg" alt="Hera's symbol, a sceptor/peacock">
+      <h3>Ἥρας Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="demeter.jpg" alt="Demeter's symbol, a sickle/wheat">
+      <h3>Δήμητρος Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="athena.jpg" alt="Athena's symbol, an owl/olive tree.">
+      <h3>Ἀθηνᾶς Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="ares.jpg" alt="Ares' symbol, the symbol for mars his roman counterpart/sheild and spear.">
+      <h3>Ἄρεως Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="aphtodite.jpg" alt="Aphrodite's symbol, a dove/seashell(scallop).">
+      <h3>Ἀφροδίτης Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="artemis.jpg" alt="Artemis' symbol, the moon/arrow.">
+      <h3>Ἀρτέμιδος Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="apollo.jpg" alt="Apollo's symbol, lyre/sun.">
+      <h3>Ἀπόλλωνος Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="dionysus.jpg" alt="Dionysus' symbol, a grape vine/ivy.">
+      <h3>Διονύσου Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="hestia.jpg" alt="Hestia's symbol, hearth/fire.">
+      <h3>Ἑστίας Ἐπιστολή</h3>
+    </div>
+    
+    <div class="god-card">
+      <img src="hephaestus.jpg" alt="Hephaestus's symbol, fire/hammer.">
+      <h3>Ἡφαίστου Ἐπιστολή</h3>
+    </div>
+    
+  </div>
+    
+  <!-- First Pop-up -->
+  <div class="popup-overlay" id="access-popup">
+    <div class="popup-box">
+      <h2>Uh-oh!</h2>
+      <p>Are you supposed to be here?</p>
+
+      <div class="popup-buttons">
+        <button type="button" id="no-button">No</button>
+        <button type="button" id="yes-button">Yes</button>
+      </div>
+    </div>
+  </div>
+    
+  <!-- Second Pop-up -->
+  <div class="popup-overlay" id="nice-try-popup">
+    <div class="popup-box">
+      <button type="button" class="popup-close" id="nice-try-close">&times;</button>
+      <h2>Nice try!</h2>
+      <p>We know you're not a Θεός or Θεότης. Please use the appropriate channels.</p>
+    </div>
+  </div>
     
     
-</div>   
-  
-  
-  
-  
-  
-  
     
+</div>     
     <footer>
     <div class="footer-container">
 
@@ -156,6 +371,29 @@
 
     </div>
   </footer>
-  
+  <script>
+  // Show the first pop-up when a god's card is clicked
+  document.querySelector(".god-grid").addEventListener("click", function(event) {
+    if (event.target.closest(".god-card")) {
+      document.getElementById("access-popup").style.display = "flex";
+    }
+  });
+
+  // Clicking No returns to the homepage
+  document.getElementById("no-button").addEventListener("click", function() {
+    window.location.href = "index.html";
+  });
+
+  // Clicking Yes opens the second pop-up
+  document.getElementById("yes-button").addEventListener("click", function() {
+    document.getElementById("access-popup").style.display = "none";
+    document.getElementById("nice-try-popup").style.display = "flex";
+  });
+
+  // Clicking X on the second pop-up takes the visitor to the demigod page
+  document.getElementById("nice-try-close").addEventListener("click", function() {
+    window.location.href = "demigod.html";
+  });
+</script>
 </body>
 </html>
