@@ -240,6 +240,64 @@
       margin-bottom: 0;
     }
     
+    .first-time-box {
+      background-color: #e5c1a5;
+      border: 1px solid #862f0a;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      margin: 25px 20px;
+    }
+    
+    .first-time-box h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 32px;
+      margin: 5px;
+    }
+    
+    .first-time-box p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      margin: 10px;
+    }
+    
+    .submit-section {
+      text-align: center;
+      margin: 30px 0;
+    }
+    
+    .submit-section button {
+      background-color: #862f0a;
+      color: #fff1e6;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 23px;
+      padding: 12px 35px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    
+    .submit-section button:hover {
+      background-color: #4d1905;
+    }
+    
+    .submit-popup {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 500px;
+      padding: 30px;
+      box-sizing: border-box;
+      background-color: #862f0a;
+      color: #fff1e6;
+      border: 2px solid #4d1905;
+      border-radius: 15px;
+      text-align: center;
+      z-index: 1000;
+    }
+    
     footer {
       width: 1200px;
       background-color: #4d1905;
@@ -308,6 +366,7 @@
   
   <div class="main-container">
 
+    <form id="delivery-form">
     <div class="Step-1">
       <h1>Step 1. Choose Delivery Type</h1>
       <h3>Select the option that best suits your shipment.</h3>
@@ -494,7 +553,29 @@
   </div>
 </div>
     
-  </div>
+    <div class="Step-5">
+
+      <div class="first-time-box">
+        <h2>First Time? It's on us!</h2>
+        <p>Your first delivery with Hermes Express is completely free. 
+        Let us take care of your shipment, courtesy of Hermes himself!</p>
+      </div>
+
+      <div class="submit-section">
+        <button type="submit">Submit Delivery</button>
+      </div>
+
+    </div>
+      </div>
+      </form>
+    
+      <div class="submit-popup" id="submit-popup">
+        <h2>Shipment Request Received</h2>
+        <p>Thank you for choosing Hermes Express. Your delivery request has been received. We'll take it from here.</p>
+        <button type="button" id="close-submit-popup">Close</button>
+      </div>
+      
+  
   </div>    
   <footer>
     <div class="footer-container">
@@ -530,5 +611,19 @@
     window.location.href = "divine.html";
   });
   </script>
+  
+  <script>
+  document.getElementById("delivery-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    this.reset();
+
+    document.getElementById("submit-popup").style.display = "block";
+  });
+
+  document.getElementById("close-submit-popup").addEventListener("click", function() {
+    document.getElementById("submit-popup").style.display = "none";
+  });
+</script>
 </body>
 </html>
