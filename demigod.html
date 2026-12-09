@@ -55,11 +55,207 @@
       height: auto;
     }
     
+    .demigod-hero {
+      position: relative;
+      width: 1200px;
+      height: 450px;
+      overflow: hidden;
+    }
     
+    .demigod-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: blur(2px) opacity(80%);
+    }
     
+    .demigod-hero h1 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      font-family: 'Caesar Dressing', serif;
+      font-size: 65px;
+      color: #4d1905;
+      text-align: center;
+      transform: translate(-50%, -100%) scaleX(1.8) scaleY(2.5);
+      text-shadow: 1px 1px 0px #eab749;
+    }
     
+    .demigod-welcome,
+    .demigod-warning {
+      padding: 30px 60px;
+      margin: 35px;
+      text-align: center;
+    }
     
+    .demigod-welcome h2,
+    .demigod-warning h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 32px;
+      color: #4d1905;
+      margin-bottom: 15px;
+    }
     
+    .demigod-welcome p,
+    .demigod-warning p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 22px;
+      line-height: 1.5;
+      color: #4d1905;
+      margin: 0;
+    }
+    
+    .demigod-warning {
+      background-color: #f2dfd0;
+      border: 2px solid #eab749;
+      border-radius: 12px;
+    }
+    
+    .affiliation-section {
+      margin: 50px 0;
+      text-align: center;
+    }
+    
+    .affiliation-section h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 35px;
+      color: #4d1905;
+    }
+    
+    .affiliation-section p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 21px;
+      color: #4d1905;
+    }
+    
+    .affiliation-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin: 35px;
+    }
+    
+    .affiliation-card {
+      background-color: #f2dfd0;
+      border: 2px solid #eab749;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    
+    .affiliation-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .affiliation-card img {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+    }
+    
+    .affiliation-card h3 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 25px;
+      color: #4d1905;
+    }
+    
+    .affiliation-card input {
+      width: 90%;
+      padding: 10px;
+      box-sizing: border-box;
+      border: 1px solid #862f0a;
+      border-radius: 6px;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 17px;
+    }
+    
+    .other-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 50px;
+    }
+    
+    .other-input {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+    }
+    
+    .other-input input {
+      width: 75%;
+    }
+    
+    .other-input button {
+      padding: 10px 15px;
+      background-color: #862f0a;
+      color: #fff1e6;
+      border: none;
+      border-radius: 6px;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 17px;
+      cursor: pointer;
+    }
+    
+    .other-input button:hover {
+      background-color: #eab749;
+      color: #4d1905;
+    }
+    
+    .final-popup {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+    
+    .final-popup-box {
+      width: 550px;
+      padding: 35px;
+      background-color: #862f0a;
+      color: #fff1e6;
+      border: 2px solid #eab749;
+      border-radius: 12px;
+      text-align: center;
+    }
+    
+    .final-popup-box h2 {
+      font-family: 'Caesar Dressing', serif;
+      font-size: 30px;
+      color: #eab749;
+    }
+    
+    .final-popup-box p {
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 20px;
+      line-height: 1.5;
+    }
+    
+    .final-popup-box button {
+      padding: 12px 22px;
+      margin-top: 15px;
+      background-color: #4d1905;
+      color: #fff1e6;
+      border: 1px solid #eab749;
+      border-radius: 6px;
+      font-family: 'GFS Neohellenic', serif;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    
+    .final-popup-box button:hover {
+      background-color: #eab749;
+      color: #4d1905;
+    }
     
     footer {
       width: 1200px;
@@ -123,22 +319,69 @@
     <a href="im.html">Iris Messages</a>
   </nav>
   
-  <h1>
-    Demigod Page (for demigods only)
-  </h1>
+  <div class="demigod-hero">
+    <img src="demigod-hero.jpg" alt="A city under stormy clouds and above waves of water.">
+    <h1>Ἡμίθεος</h1>
+  </div>
+  
+      <div class="demigod-welcome">
+        <h2>Καλῶς ὁρίσατε, Ἡμίθεοι!</h2>
+        <p>Welcome, Ἡμίθεοι! If you've made it this far, congratulations on finding one of the most helpful tools in Ὄλυμπος. Well, perhaps second to Ἶρις and her little Ἶρις business. Feel free to explore the site and make use of our services whenever you need them. But not too often...</p>
+      </div>
+      
+      <div class="demigod-warning">
+        <h2>⚠ A Word of Caution ⚠</h2>
+        <p>There aren't many rules for you Ἡμίθεοι, but do keep in mind that all mail arriving at Ὄλυμπος will be thoroughly inspected. We certainly don't want a repeat of Μεδούσης head situation, if you know what we mean... For everyone's safety, please declare any Ὕποπτος, Κηλητός, Ἐπικατάρατος, or potentially dangerous contents before shipping.</p>
+      </div>
+    
+      <div class="affiliation-section">
+        <h2>Choose Your Affiliation</h2>
+        <p>Where do you call home, demigod?</p>
+
+      <div class="affiliation-grid">
+
+        <div class="affiliation-card">
+          <img src="half-blood.png" alt="Camp Half-Blood symbol.">
+          <h3>Camp Half-Blood</h3>
+          <p>For Greek Ἡμίθεοι and their companions.</p>
+        </div>
+
+        <div class="affiliation-card">
+          <img src="jupiter.png" alt="Camp Jupiter symbol.">
+          <h3>Camp Jupiter</h3>
+          <p>For Roman Ἡμίθεοι and members of the legion.</p>
+        </div>
+
+      <div class="affiliation-card other-card">
+          <h3>Other</h3>
+          <p>Somewhere else? Let us know!</p>
+
+        <div class="other-input">
+          <input type="text" placeholder="Enter your affiliation...">
+          <button type="button">Enter</button>
+        </div>
+      </div>
+
+      </div>
+    </div>
+    
+    <div class="final-popup" id="final-popup">
+        <div class="final-popup-box">
+          <h2>⚠ CONNECTION ERROR ⚠</h2>
+
+          <p>Something seems to be interfering with your connection...</p>
+
+          <p>The page you're trying to access may not exist, or perhaps you're seeing something that was never meant for mortal eyes. Strange things happen when the Mist begins to wear thin.</p>
+
+          <p>We strongly advise you to leave this page immediately.</p>
+
+          <p><strong>You shouldn't be here. Goodbye. For good this time.</strong></p>
+
+          <button type="button" id="final-close">Return to Safety</button>
+        </div>
+    </div>
+    
 </div>    
-    
-    
-  
-  
-  
-  
-  
-  
-  
-    
-    
-    
   <footer>
     <div class="footer-container">
 
@@ -156,8 +399,20 @@
         <p>Phone: (000) 000-0000</p>
         <p>Email: <a href="mailto:haabukar@uwaterloo.ca">haabukar@uwaterloo.ca</a></p>
       </div>
-
+      
     </div>
   </footer>
+  
+  <script>
+      document.querySelector(".affiliation-grid").addEventListener("click", function(event) {
+        if (event.target.closest(".affiliation-card")) {
+      document.getElementById("final-popup").style.display = "flex";
+      }
+    });
+
+      document.getElementById("final-close").addEventListener("click", function() {
+      window.location.href = "index.html";
+    });
+  </script>
 </body>
 </html>
